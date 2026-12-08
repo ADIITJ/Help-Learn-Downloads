@@ -1,24 +1,29 @@
-# Help Learn — private Mac downloads
+# Help Learn
 
-Free native learning workspace for invited users. This repository contains **downloadable applications and release instructions only**. Application source is kept separately and is not included in this repository or GitHub's generated source archives.
+A personal learning workspace for **Apple Silicon Mac** and **Windows x64**.
 
-Download the latest release from the **Releases** section. Choose:
+[Visit the website](https://adiitj.github.io/Help-Learn-Downloads/) · [Download the latest release](https://github.com/ADIITJ/Help-Learn-Downloads/releases/latest)
 
-- **DMG**: open it, drag Help Learn into Applications, eject the image, then open the app.
-- **Universal ZIP**: unzip and copy Help Learn.app to Applications or another writable folder.
+Free direct installers. No GitHub account is needed. This repository contains the public website, installers, checksums and update metadata. Application source remains in a separate private repository.
 
-Both formats support Apple Silicon and Intel Macs running **macOS 14 or later**. No Xcode, Homebrew, Python, installer service, App Store account, or subscription is required to run Help Learn. Downloaders need a GitHub account and access to this private repository.
+## Installation
 
-The free build is **ad-hoc signed and not Apple notarized**. Gatekeeper may require a first-launch approval. Verify the official download and SHA-256 checksums, then follow [Apple's per-app approval instructions](https://support.apple.com/en-us/102445) if you choose to trust it. Managed work/school Macs may prohibit that approval. Keep normal security protections enabled.
+**Mac:** Download the Apple Silicon DMG, open it, and drag Help Learn into Applications. macOS 14 or later is required. A ZIP is available for portable copying. These builds use an ad-hoc signature and are **not Apple notarized**. If macOS blocks the first launch, verify the download origin and checksums, then follow [Apple's per-app approval instructions](https://support.apple.com/en-us/102445). Managed devices may prohibit overrides. Do not disable Gatekeeper globally.
 
-Use **Import existing course** without API keys: copy its prompt into the chat where you already built your course, paste back the Markdown answer, preview, and import. Optional in-app AI/search APIs require your own provider credentials and have their own account/quota terms.
+**Windows:** Download `Help-Learn-Windows-x64-Setup.exe` and run the current-user installer. Windows 10/11 x64 and WebView2 are required; the installer offers WebView2 installation when missing. The installer is **not Authenticode signed**; Windows may display an unknown-publisher/SmartScreen prompt. Verify the source and SHA256SUMS before choosing whether to proceed. No administrator installation is normally required.
 
-Courses, notes, imported context, handwritten attachments and progress are stored locally in `~/Library/Application Support/HelpLearn`. They survive app and Mac restarts. Quit the app on both Macs before copying the entire folder to transfer an existing library. API keys remain in each Mac's Keychain. Downloads contain no developer courses or credentials.
+**Updates:** Use Check for Updates inside the app. Mac uses Sparkle Ed25519 signatures; Windows uses Tauri signed updater packages. The signature keys are pinned in each app. Downloads do not contain shared GitHub credentials. You choose when to install and restart. Update signing is separate from Apple's notarization or Microsoft's publisher-signing services.
 
-## Attribution and integrity
+## Getting started
 
-Publisher: **ADIITJ**. Product identity: `47CE9E80-F0EC-4934-AF87-B071F405A0BC`. Public mark: **HL-47CE-F0EC**.
+- Import an existing Markdown course without a key. The app provides a prompt to copy into the chat where you made the course, then previews the returned table before importing.
+- Or configure your own OpenAI, Anthropic, Gemini, or Vertex AI credential. External provider usage has its own terms and charges.
+- Courses, manual progress, general lesson notebooks, and separate video/article text and image notes are stored on your computer and persist after restarts.
 
-The UI and icon have a seven-bar product seal. **About Help Learn** shows a release/source fingerprint and an offline integrity check. Release assets include `ReleaseManifest.json` and `SHA256SUMS.txt` for comparison with the trusted files here. These marks identify the product/build, not users or devices. There is no screenshot collection, telemetry or installation tracker. A screenshot mark alone does not establish copying.
+Back up the entire local data folder. There is no automatic cross-device sync. Credentials are kept in the operating system's credential store. Downloads never include the developer's courses or API keys.
 
-Copyright © 2026 ADIITJ. The binary is free for personal learning. Rebranding, removal of attribution, source reuse and redistribution require publisher permission. Third-party educational resources and user content retain their respective ownership and terms. See the NOTICE supplied with the app.
+## Attribution
+
+Publisher: **ADIITJ**. Static product mark: **HL-47CE-F0EC**. Product marks do not identify installations, people, or devices. Screenshot resemblance and product marks can offer attribution clues, but do not prove copying.
+
+Free personal use of official binaries. Source reuse, rebranding and redistribution are reserved under the included NOTICE. Third-party course materials remain owned by their publishers.
